@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boudy's digital hub - Links to social profiles, dev projects, productivity tools, and curated content.">
+    <title>Boudy // Digital Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <div class="floating-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="particles-container" id="particles"></div>
+
+    <div class="loader-overlay" id="loader">
+        <div class="loader-shape"></div>
+        <div class="loader-text">Loading</div>
+    </div>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41M12 6a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+    </button>
+
+    <div class="page-wrapper">
+        <main class="container">
+            <header class="header">
+                <div class="profile-section">
+                    <div class="avatar-container">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-ring avatar-ring-2"></div>
+                        <img src="small.png" alt="Boudy's Avatar" class="avatar" loading="eager">
+                        <div class="avatar-glow"></div>
+                    </div>
+                    <div class="title-group">
+                        <h1 class="main-title" data-text="Hello, I'm Boudy">Hello, I'm Boudy</h1>
+                        <p class="subtitle">Developer, creator, and digital explorer</p>
+                    </div>
+                    <div class="live-time">
+                        <span id="date"></span>
+                    </div>
+                </div>
+            </header>
+
+            <nav class="nav-buttons">
+                <a href="links.html" class="nav-btn">
+                    <span>🔖</span>
+                    <span>Bookmarks</span>
+                </a>
+                <a href="spotify.html" class="nav-btn">
+                    <span>🎧</span>
+                    <span>Playlists</span>
+                </a>
+            </nav>
+
+            <section class="content-grid">
+                <article class="card">
+                    <div class="card-header">
+                        <div class="card-icon">🌐</div>
+                        <div>
+                            <h2 class="card-title">~/Connect Zone</h2>
+                            <p class="card-subtitle">Where to find me</p>
+                        </div>
+                    </div>
+                    <ul class="link-list">
+                        <li class="link-item"><a href="https://t.me/boudywho" target="_blank" rel="noopener noreferrer">Telegram<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://discordapp.com/users/520586357563981825" target="_blank" rel="noopener noreferrer">Discord<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://open.spotify.com/user/9a0lne9nzoaotfed3eq9pbqcv?si=7e1fd4e7391346c9" target="_blank" rel="noopener noreferrer">Spotify<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://www.youtube.com/@boudyisnoob" target="_blank" rel="noopener noreferrer">YouTube<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://monkeytype.com/profile/boudywho/" target="_blank" rel="noopener noreferrer">MonkeyType<span>↗</span></a></li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <div class="card-icon">💻</div>
+                        <div>
+                            <h2 class="card-title">~/Dev Playground</h2>
+                            <p class="card-subtitle">My dev corner</p>
+                        </div>
+                    </div>
+                    <ul class="link-list">
+                        <li class="link-item"><a href="https://github.com/boudywho" target="_blank" rel="noopener noreferrer">GitHub<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://t.me/quirkyboudy" target="_blank" rel="noopener noreferrer">Telegram Channel<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://discordapp.com/users/1181654270970441819" target="_blank" rel="noopener noreferrer">Discord Bot<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://aur.archlinux.org/" target="_blank" rel="noopener noreferrer">Arch User Repository<span>↗</span></a></li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <div class="card-icon">🛠️</div>
+                        <div>
+                            <h2 class="card-title">~/Productivity</h2>
+                            <p class="card-subtitle">Tools I use daily</p>
+                        </div>
+                    </div>
+                    <ul class="link-list">
+                        <li class="link-item"><a href="https://notion.so" target="_blank" rel="noopener noreferrer">Notion<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://keep.google.com/u/0/" target="_blank" rel="noopener noreferrer">Google Keep<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://www.wojodacademy.com/dashboard" target="_blank" rel="noopener noreferrer">Wojod Academy<span>↗</span></a></li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <div class="card-icon">🔴</div>
+                        <div>
+                            <h2 class="card-title">~/Reddit Sphere</h2>
+                            <p class="card-subtitle">Communities I follow</p>
+                        </div>
+                    </div>
+                    <ul class="link-list">
+                        <li class="link-item"><a href="https://www.reddit.com/user/boudywho" target="_blank" rel="noopener noreferrer">My Profile<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://reddit.com/r/unixporn/" target="_blank" rel="noopener noreferrer">r/unixporn<span>↗</span></a></li>
+                        <li class="link-item"><a href="https://reddit.com/r/archlinux/" target="_blank" rel="noopener noreferrer">r/archlinux<span>↗</span></a></li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="spotify-section">
+                <iframe style="border-radius:16px" src="https://open.spotify.com/embed/playlist/4flLBKLFrEh1TzANTYGTPa?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </section>
+        </main>
+    </div>
+
+    <div class="scroll-indicator">Scroll</div>
+
+    <script src="index.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const loader = document.getElementById('loader');
+            const cursor = document.querySelector('.cursor');
+            const cursorTrail = document.querySelector('.cursor-trail');
+            const cards = document.querySelectorAll('.card');
+            const playlistCards = document.querySelectorAll('.playlist-card');
+            const themeToggle = document.getElementById('themeToggle');
+
+            setTimeout(() => {
+                loader.classList.add('hidden');
+            }, 800);
+
+            let mouseX = 0, mouseY = 0;
+            let trailX = 0, trailY = 0;
+
+            document.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+                cursor.style.left = mouseX + 'px';
+                cursor.style.top = mouseY + 'px';
+            });
+
+            setInterval(() => {
+                trailX += (mouseX - trailX) * 0.15;
+                trailY += (mouseY - trailY) * 0.15;
+                cursorTrail.style.left = trailX + 'px';
+                cursorTrail.style.top = trailY + 'px';
+                cursorTrail.style.opacity = '0.6';
+            }, 16);
+
+            document.addEventListener('mousedown', () => cursor.classList.add('clicking'));
+            document.addEventListener('mouseup', () => cursor.classList.remove('clicking'));
+
+            const interactiveElements = document.querySelectorAll('a, button, .card');
+            interactiveElements.forEach(el => {
+                el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+                el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+            });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            cards.forEach((card, i) => {
+                card.style.transitionDelay = `${i * 0.1}s`;
+                observer.observe(card);
+            });
+
+            playlistCards.forEach((card, i) => {
+                card.style.transitionDelay = `${i * 0.15}s`;
+                observer.observe(card);
+            });
+
+            document.querySelectorAll('.spotify-section').forEach(section => {
+                observer.observe(section);
+            });
+
+            document.querySelectorAll('.section-divider').forEach(div => {
+                observer.observe(div);
+            });
+
+            const cardsForMouse = document.querySelectorAll('.card');
+            cardsForMouse.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = ((e.clientX - rect.left) / rect.width) * 100;
+                    const y = ((e.clientY - rect.top) / rect.height) * 100;
+                    card.style.setProperty('--mouse-x', x + '%');
+                    card.style.setProperty('--mouse-y', y + '%');
+                });
+            });
+
+            themeToggle.addEventListener('click', () => {
+                const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+                document.documentElement.setAttribute('data-theme', isLight ? 'dark' : 'light');
+                localStorage.setItem('theme', isLight ? 'dark' : 'light');
+            });
+
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            }
+
+            const particlesContainer = document.getElementById('particles');
+            for (let i = 0; i < 30; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 15 + 's';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particle.style.opacity = Math.random() * 0.4 + 0.1;
+                const size = Math.random() * 4 + 2;
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                particlesContainer.appendChild(particle);
+            }
+
+            const title = document.querySelector('.main-title');
+            if (title) {
+                const text = title.textContent;
+                title.innerHTML = '';
+                text.split('').forEach((char, i) => {
+                    const span = document.createElement('span');
+                    span.className = 'char';
+                    span.textContent = char === ' ' ? '\u00A0' : char;
+                    span.style.animationDelay = `${0.3 + i * 0.05}s`;
+                    title.appendChild(span);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
