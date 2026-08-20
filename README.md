@@ -1,4 +1,4 @@
-﻿# Boudy // Digital Hub 🚀
+# Boudy // Digital Hub 🚀
 
 A modern, high-tactile personal command center and curated bookmarks catalog built with pure web technologies and hosted on GitHub Pages.
 

@@ -1,4 +1,4 @@
-﻿/**
+/**
  * BOUDY // DIGITAL HUB - CLIENT CORE ENGINE
  * Fully verified time, search, filter, theme, and navigation controller.
  */
@@ -16,7 +16,7 @@
       const days = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
       const dayName = days[now.getDay()];
       
-      const pad = (n) => String(n).padStart(2, '0');
+      const pad = function (n) { return String(n).padStart(2, '0'); };
       const hours = pad(now.getHours());
       const minutes = pad(now.getMinutes());
       const seconds = pad(now.getSeconds());
@@ -24,9 +24,9 @@
       const month = pad(now.getMonth() + 1);
       const year = now.getFullYear();
 
-      const timeString = ${dayName} :: // ..;
+      const timeString = dayName + ' ' + hours + ':' + minutes + ':' + seconds + ' // ' + day + '.' + month + '.' + year;
 
-      timeElements.forEach((el) => {
+      timeElements.forEach(function (el) {
         el.textContent = timeString;
       });
     } catch (e) {
@@ -88,7 +88,7 @@
     function applyFilter() {
       let totalVisibleCards = 0;
 
-      bentoCards.forEach((card) => {
+      bentoCards.forEach(function (card) {
         const cardCategory = card.getAttribute('data-category') || '';
         const listItems = card.querySelectorAll('.link-stack li');
         
@@ -102,10 +102,11 @@
         let visibleItemsInCard = 0;
 
         if (listItems.length > 0) {
-          listItems.forEach((li) => {
+          listItems.forEach(function (li) {
             const text = (li.textContent || '').toLowerCase();
-            const linkHref = (li.querySelector('a')?.getAttribute('href') || '').toLowerCase();
-            const matchesSearch = !searchQuery || text.includes(searchQuery) || linkHref.includes(searchQuery);
+            const linkEl = li.querySelector('a');
+            const linkHref = (linkEl ? linkEl.getAttribute('href') : '').toLowerCase();
+            const matchesSearch = !searchQuery || text.indexOf(searchQuery) !== -1 || linkHref.indexOf(searchQuery) !== -1;
 
             if (matchesSearch) {
               li.style.display = '';
@@ -115,9 +116,8 @@
             }
           });
         } else {
-          // Card without list items (if any)
           const cardText = (card.textContent || '').toLowerCase();
-          if (!searchQuery || cardText.includes(searchQuery)) {
+          if (!searchQuery || cardText.indexOf(searchQuery) !== -1) {
             visibleItemsInCard = 1;
           }
         }
@@ -136,16 +136,16 @@
     }
 
     if (searchInput) {
-      searchInput.addEventListener('input', (e) => {
-        searchQuery = e.target.value.trim().toLowerCase();
+      searchInput.addEventListener('input', function (e) {
+        searchQuery = (e.target.value || '').trim().toLowerCase();
         applyFilter();
       });
     }
 
-    filterPills.forEach((pill) => {
-      pill.addEventListener('click', (e) => {
+    filterPills.forEach(function (pill) {
+      pill.addEventListener('click', function (e) {
         e.preventDefault();
-        filterPills.forEach((p) => p.classList.remove('active'));
+        filterPills.forEach(function (p) { p.classList.remove('active'); });
         pill.classList.add('active');
         currentCategory = pill.getAttribute('data-filter') || 'all';
         applyFilter();
@@ -155,8 +155,9 @@
 
   // --- 4. Global Keyboard Navigation ---
   function setupKeyboardShortcuts() {
-    document.addEventListener('keydown', (e) => {
-      if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) {
+    document.addEventListener('keydown', function (e) {
+      const activeTag = document.activeElement ? document.activeElement.tagName : '';
+      if (['INPUT', 'TEXTAREA'].indexOf(activeTag) !== -1) {
         if (e.key === 'Escape') {
           document.activeElement.blur();
         }
@@ -195,21 +196,18 @@
   setInterval(updateTime, 1000);
 
   // Initialize interactive components when DOM is ready
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-      updateTime();
-      document.querySelectorAll('.dock-theme-toggle, #themeToggle').forEach((btn) => {
-        btn.addEventListener('click', toggleTheme);
-      });
-      setupSearchAndFilters();
-      setupKeyboardShortcuts();
-    });
-  } else {
+  function init() {
     updateTime();
-    document.querySelectorAll('.dock-theme-toggle, #themeToggle').forEach((btn) => {
+    document.querySelectorAll('.dock-theme-toggle, #themeToggle').forEach(function (btn) {
       btn.addEventListener('click', toggleTheme);
     });
     setupSearchAndFilters();
     setupKeyboardShortcuts();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
   }
 })();
