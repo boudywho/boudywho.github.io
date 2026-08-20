@@ -1,252 +1,497 @@
-<!DOCTYPE html>
-<html lang="en">
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Boudy's curated collection of useful resources, tools, and links.">
-    <title>Boudy // Curated Links</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boudy // Curated Links - Handpicked collection of AI agent skills, tooling, modified Android APKs, and essential utilities.">
+  <title>Boudy // Curated Bookmarks</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="cursor"></div>
-    <div class="cursor-trail"></div>
+  <!--
+  THESIS: High-density modular resource catalog replacing slow card grids with a fast, filterable cyber-index.
+  OWN-WORLD: Obsidian slate canvas with precision amber & emerald accents, JetBrains Mono & Iosevka typography, and zero gradient slop.
+  STORY: Visitors instantly search, filter, and access curated AI agent ecosystems, Android APK repositories, and system tools.
+  FIRST VIEWPORT: Status bar, curated header with small1.png avatar, search/filter pill dock, and high-contrast Bento link blocks.
+  FORM: Bento Cyber-Index (Seed 1d4c541f).
+  FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+  -->
 
-    <div class="floating-orbs">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="orb orb-3"></div>
+  <div class="app-container">
+    <!-- System Ticker Bar -->
+    <header class="system-bar" role="banner">
+      <div class="system-status">
+        <span class="status-indicator" aria-hidden="true"></span>
+        <span>INDEX: CURATED REPOSITORY // 33 ITEMS</span>
+      </div>
+      <div class="system-time" id="date" aria-label="System Time">
+        SYNCING TIME...
+      </div>
+    </header>
+
+    <!-- Header Console -->
+    <section class="hero-card" aria-labelledby="links-title">
+      <div class="hero-content">
+        <div class="avatar-wrapper">
+          <img src="small1.png" alt="Curated Collection Icon" class="avatar-img" width="92" height="92" loading="eager">
+        </div>
+        <div class="hero-text">
+          <div class="hero-title-row">
+            <h1 id="links-title" class="hero-name">Curated Bookmarks</h1>
+            <span class="hero-badge">LIBRARY // V2.2</span>
+          </div>
+          <p class="hero-desc">
+            A comprehensive index of top AI agent capabilities, SKILL.md ecosystems, Android mod repositories, and client enhancements.
+          </p>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span>CATEGORIES:</span>
+          <strong>4 SECTORS</strong>
+        </div>
+        <div class="stat-item">
+          <span>CURATION:</span>
+          <strong>VERIFIED SOURCES</strong>
+        </div>
+        <div class="stat-item">
+          <span>TOTAL ENTRIES:</span>
+          <strong>33 REPOSITORIES & TOOLS</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search & Category Filters -->
+    <div class="control-bar" role="search">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" class="search-input" placeholder="Search across 33 curated links..." aria-label="Filter bookmarks">
+        <span class="search-shortcut" aria-hidden="true">/</span>
+      </div>
+      <div class="filter-pills" role="toolbar" aria-label="Bookmark Categories">
+        <button class="filter-pill active" data-filter="all">All Bookmarks</button>
+        <button class="filter-pill" data-filter="ai-skills">~/AI Agent Skills</button>
+        <button class="filter-pill" data-filter="essential-apps">~/Essential Apps</button>
+        <button class="filter-pill" data-filter="apk-repos">~/Mod APK Repos</button>
+        <button class="filter-pill" data-filter="social-mods">~/Social Mods</button>
+      </div>
     </div>
 
-    <div class="particles-container" id="particles"></div>
+    <!-- Bento Link Grid -->
+    <main class="bento-grid">
+      <!-- Sector 1: AI Agent Skills & Ecosystem -->
+      <article class="bento-card bento-card-full" data-category="ai-skills">
+        <div class="bento-header">
+          <div class="bento-header-left">
+            <div class="bento-icon-wrapper" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+              </svg>
+            </div>
+            <div>
+              <h2 class="bento-title">~/AI Agent Skills & Ecosystem</h2>
+            </div>
+          </div>
+          <span class="bento-badge">14 RESOURCES</span>
+        </div>
+        <ul class="link-stack">
+          <li>
+            <a href="https://skills.sh/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">skills.sh</span>
+                <span class="link-entry-meta">Searchable SKILL.md Directory & Leaderboard</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.skills.sh/pbakaus/impeccable" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Impeccable on skills.sh</span>
+                <span class="link-entry-meta">Frontend Design & Polish Skill Suite</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/github/awesome-copilot" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">github/awesome-copilot</span>
+                <span class="link-entry-meta">Agents, Instructions, Skills, Hooks & Workflows</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/hesreallyhim/awesome-claude-code" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">hesreallyhim/awesome-claude-code</span>
+                <span class="link-entry-meta">Skills, Agents, Tooling & Orchestration</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/ComposioHQ/awesome-claude-skills" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Composio awesome-claude-skills</span>
+                <span class="link-entry-meta">1,000+ Production-Ready Agent Skills</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/sickn33/antigravity-awesome-skills" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Antigravity Awesome Skills</span>
+                <span class="link-entry-meta">1,600+ Skills, Bundles & Workflows</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://agents.md/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">AGENTS.md Website & Spec</span>
+                <span class="link-entry-meta">Linux Foundation Agentic Standard</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Ischca/awesome-agents-md" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Ischca/awesome-agents-md</span>
+                <span class="link-entry-meta">Real-World AGENTS.md Examples & Guides</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/khasky/awesome-agents-md" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">khasky/awesome-agents-md</span>
+                <span class="link-entry-meta">Modular Engineering & Security AGENTS.md</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/madhvantyagi/SOUL.md" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">madhvantyagi/SOUL.md</span>
+                <span class="link-entry-meta">Reusable Agent Personality & Soul Library</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/totalmarkdown/soul.md" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">totalmarkdown/soul.md</span>
+                <span class="link-entry-meta">Open Spec for Agent Character Layers</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://hermes-agent.nousresearch.com/docs/user-guide/which-file-does-what" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Hermes — Which File Does What?</span>
+                <span class="link-entry-meta">Architecture: SOUL / AGENTS / SKILL / MCP</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://hermes-agent.nousresearch.com/docs/reference/skills-catalog" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Hermes Skills Catalog</span>
+                <span class="link-entry-meta">Bundled & Optional Agent Capabilities</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">obra/superpowers</span>
+                <span class="link-entry-meta">Subagent-Driven Development Methodology</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+        </ul>
+      </article>
 
-    <div class="loader-overlay" id="loader">
-        <div class="loader-shape"></div>
-        <div class="loader-text">Loading</div>
-    </div>
+      <!-- Sector 2: Essential Apps & Utilities (Combined Full List) -->
+      <article class="bento-card bento-card-full" data-category="essential-apps">
+        <div class="bento-header">
+          <div class="bento-header-left">
+            <div class="bento-icon-wrapper" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <div>
+              <h2 class="bento-title">~/Essential Apps & Utilities</h2>
+            </div>
+          </div>
+          <span class="bento-badge">9 APPS</span>
+        </div>
+        <ul class="link-stack">
+          <li>
+            <a href="https://revanced.app/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">ReVanced</span>
+                <span class="link-entry-meta">Advanced YouTube Enhancer & Adblocker</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.xmanagerapp.com/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">xManager</span>
+                <span class="link-entry-meta">Spotify Ad-Free Manager & Patcher</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://exteragram.app/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Exteragram</span>
+                <span class="link-entry-meta">Enhanced Telegram Client with Custom Tools</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://f-droid.org/en/packages/us.spotco.fennec_dos/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Fennec F-Droid</span>
+                <span class="link-entry-meta">Privacy-Hardened Firefox Browser Build</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Poweramp</span>
+                <span class="link-entry-meta">Audiophile Hi-Res Music Engine & Equalizer</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://chelpus.com/download/LuckyPatchers.com_Official_Installer_10.9.9.apk" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Lucky Patcher</span>
+                <span class="link-entry-meta">System & Application Permission Modifier</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://whatsaero.com/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">WhatsApp Aero</span>
+                <span class="link-entry-meta">Modern UI WhatsApp Client Modification</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jameskokoska/Cashew" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Cashew Finance</span>
+                <span class="link-entry-meta">Open-Source Budget & Expense Tracker</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.paget96projects.com/battery-guru.html" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Battery Guru</span>
+                <span class="link-entry-meta">Battery Health Monitor & Power Optimization</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+        </ul>
+      </article>
 
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41M12 6a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+      <!-- Sector 3: Mod APK Repositories -->
+      <article class="bento-card" data-category="apk-repos">
+        <div class="bento-header">
+          <div class="bento-header-left">
+            <div class="bento-icon-wrapper" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <div>
+              <h2 class="bento-title">~/Mod APK Repos</h2>
+            </div>
+          </div>
+          <span class="bento-badge">6 REPOSITORIES</span>
+        </div>
+        <ul class="link-stack">
+          <li>
+            <a href="https://modyolo.com/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Modyolo</span>
+                <span class="link-entry-meta">modyolo.com</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://liteapks.com/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">LiteAPKs</span>
+                <span class="link-entry-meta">liteapks.com</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://apk-house.com/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">APKHouse</span>
+                <span class="link-entry-meta">apk-house.com</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://apkmb.com/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">APKMb</span>
+                <span class="link-entry-meta">apkmb.com</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.revdl.com/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Revdl</span>
+                <span class="link-entry-meta">revdl.com</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://androeed.ru/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Androeed (RU)</span>
+                <span class="link-entry-meta">androeed.ru</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Sector 4: Social Media Client Mods -->
+      <article class="bento-card" data-category="social-mods">
+        <div class="bento-header">
+          <div class="bento-header-left">
+            <div class="bento-icon-wrapper" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </div>
+            <div>
+              <h2 class="bento-title">~/Social Mods</h2>
+            </div>
+          </div>
+          <span class="bento-badge">4 CLIENTS</span>
+        </div>
+        <ul class="link-stack">
+          <li>
+            <a href="https://github.com/pyoncord/Bunny" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Bunny (Discord)</span>
+                <span class="link-entry-meta">Modern Extensible Discord Mobile Client</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Schwartzblat/WhatsAppPatcher" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">WhatsAppPatcher</span>
+                <span class="link-entry-meta">Open-Source WhatsApp Client Patcher</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://thedise.me/instander/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Instander</span>
+                <span class="link-entry-meta">Quality & Privacy-Enhanced Instagram Client</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://fmmods.com/fouad-snapchat/" target="_blank" rel="noopener noreferrer" class="link-entry">
+              <div class="link-entry-left">
+                <span class="link-entry-title">Fouad Snapchat</span>
+                <span class="link-entry-meta">Feature-Extended Snapchat Mod</span>
+              </div>
+              <span class="link-arrow">↗</span>
+            </a>
+          </li>
+        </ul>
+      </article>
+    </main>
+
+    <!-- App Footer -->
+    <footer class="app-footer">
+      <p>&copy; 2026 BOUDY &bull; DIGITAL HUB</p>
+    </footer>
+  </div>
+
+  <!-- Tactile Floating Dock -->
+  <nav class="tactile-dock" aria-label="Main Navigation">
+    <a href="index.html" class="dock-btn">
+      <span>Hub</span>
+      <span class="dock-shortcut">1</span>
+    </a>
+    <a href="links.html" class="dock-btn active" aria-current="page">
+      <span>Bookmarks</span>
+      <span class="dock-shortcut">2</span>
+    </a>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <button class="dock-theme-toggle" aria-label="Toggle Dark/Light Theme">
+      <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+      </svg>
+      <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
     </button>
+  </nav>
 
-    <div class="page-wrapper">
-        <main class="container">
-            <header class="page-header">
-                <div class="profile-section">
-                    <div class="avatar-container">
-                        <div class="avatar-ring"></div>
-                        <div class="avatar-ring avatar-ring-2"></div>
-                        <img src="small1.png" alt="Book Icon" class="avatar" loading="lazy">
-                        <div class="avatar-glow"></div>
-                    </div>
-                    <h1 class="page-title" data-text="My Curated Collection">My Curated Collection</h1>
-                    <p class="subtitle">A handpicked selection of useful resources & tools</p>
-                </div>
-            </header>
-
-            <nav class="nav-buttons">
-                <a href="index.html" class="nav-btn">
-                    <span>🏠</span>
-                    <span>Main Hub</span>
-                </a>
-                <a href="spotify.html" class="nav-btn">
-                    <span>🎧</span>
-                    <span>Playlists</span>
-                </a>
-            </nav>
-
-            <div class="section-divider">Android Mods</div>
-
-            <section class="content-grid">
-                <article class="card">
-                    <div class="card-header">
-                        <div class="card-icon">📱</div>
-                        <div>
-                            <h2 class="card-title">~/Mod APKs</h2>
-                            <p class="card-subtitle">Modified Android apps</p>
-                        </div>
-                    </div>
-                    <ul class="link-list">
-                        <li class="link-item"><a href="https://modyolo.com/" target="_blank" rel="noopener noreferrer">Modyolo<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://liteapks.com/" target="_blank" rel="noopener noreferrer">LiteAPKs<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://apk-house.com/" target="_blank" rel="noopener noreferrer">APKHouse<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://apkmb.com/" target="_blank" rel="noopener noreferrer">APKMb<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://www.revdl.com/" target="_blank" rel="noopener noreferrer">Revdl<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://androeed.ru/" target="_blank" rel="noopener noreferrer">Androeed (RU)<span>↗</span></a></li>
-                    </ul>
-                </article>
-
-                <article class="card">
-                    <div class="card-header">
-                        <div class="card-icon">🔧</div>
-                        <div>
-                            <h2 class="card-title">~/Essential Apps I</h2>
-                            <p class="card-subtitle">Must-have modifications</p>
-                        </div>
-                    </div>
-                    <ul class="link-list">
-                        <li class="link-item"><a href="https://revanced.app/" target="_blank" rel="noopener noreferrer">Revanced (YouTube)<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://chelpus.com/download/LuckyPatchers.com_Official_Installer_10.9.9.apk" target="_blank" rel="noopener noreferrer">Lucky Patcher<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://whatsaero.com/" target="_blank" rel="noopener noreferrer">WhatsApp Aero<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://f-droid.org/en/packages/us.spotco.fennec_dos/" target="_blank" rel="noopener noreferrer">Fennec F-Droid<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://www.xmanagerapp.com/" target="_blank" rel="noopener noreferrer">xManager (Spotify)<span>↗</span></a></li>
-                    </ul>
-                </article>
-            </section>
-
-            <div class="section-divider">Social Media</div>
-
-            <section class="content-grid">
-                <article class="card">
-                    <div class="card-header">
-                        <div class="card-icon">✨</div>
-                        <div>
-                            <h2 class="card-title">~/Social Mods</h2>
-                            <p class="card-subtitle">Enhanced experiences</p>
-                        </div>
-                    </div>
-                    <ul class="link-list">
-                        <li class="link-item"><a href="https://github.com/pyoncord/Bunny" target="_blank" rel="noopener noreferrer">Bunny (Discord)<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://github.com/Schwartzblat/WhatsAppPatcher" target="_blank" rel="noopener noreferrer">WhatsAppPatcher<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://thedise.me/instander/" target="_blank" rel="noopener noreferrer">Instander (Instagram)<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://fmmods.com/fouad-snapchat/" target="_blank" rel="noopener noreferrer">Fouad Snapchat<span>↗</span></a></li>
-                    </ul>
-                </article>
-
-                <article class="card">
-                    <div class="card-header">
-                        <div class="card-icon">🎵</div>
-                        <div>
-                            <h2 class="card-title">~/Essential Apps II</h2>
-                            <p class="card-subtitle">More must-haves</p>
-                        </div>
-                    </div>
-                    <ul class="link-list">
-                        <li class="link-item"><a href="https://exteragram.app/" target="_blank" rel="noopener noreferrer">Exteragram (Telegram)<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer" target="_blank" rel="noopener noreferrer">Poweramp<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://github.com/jameskokoska/Cashew" target="_blank" rel="noopener noreferrer">Cashew Finance<span>↗</span></a></li>
-                        <li class="link-item"><a href="https://www.paget96projects.com/battery-guru.html" target="_blank" rel="noopener noreferrer">Battery Guru<span>↗</span></a></li>
-                    </ul>
-                </article>
-            </section>
-
-            <footer class="footer-nav">
-                <a href="index.html" class="back-link">
-                    <span>←</span>
-                    <span>Back to Main</span>
-                </a>
-            </footer>
-        </main>
-    </div>
-
-    <div class="scroll-indicator">Scroll</div>
-
-    <script src="index.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const loader = document.getElementById('loader');
-            const cursor = document.querySelector('.cursor');
-            const cursorTrail = document.querySelector('.cursor-trail');
-            const cards = document.querySelectorAll('.card');
-            const themeToggle = document.getElementById('themeToggle');
-
-            setTimeout(() => {
-                loader.classList.add('hidden');
-            }, 800);
-
-            let mouseX = 0, mouseY = 0;
-            let trailX = 0, trailY = 0;
-
-            document.addEventListener('mousemove', (e) => {
-                mouseX = e.clientX;
-                mouseY = e.clientY;
-                cursor.style.left = mouseX + 'px';
-                cursor.style.top = mouseY + 'px';
-            });
-
-            setInterval(() => {
-                trailX += (mouseX - trailX) * 0.15;
-                trailY += (mouseY - trailY) * 0.15;
-                cursorTrail.style.left = trailX + 'px';
-                cursorTrail.style.top = trailY + 'px';
-                cursorTrail.style.opacity = '0.6';
-            }, 16);
-
-            document.addEventListener('mousedown', () => cursor.classList.add('clicking'));
-            document.addEventListener('mouseup', () => cursor.classList.remove('clicking'));
-
-            const interactiveElements = document.querySelectorAll('a, button, .card');
-            interactiveElements.forEach(el => {
-                el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
-                el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
-            });
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                    }
-                });
-            }, { threshold: 0.1 });
-
-            cards.forEach((card, i) => {
-                card.style.transitionDelay = `${i * 0.1}s`;
-                observer.observe(card);
-            });
-
-            document.querySelectorAll('.section-divider').forEach(div => {
-                observer.observe(div);
-            });
-
-            document.querySelectorAll('.card').forEach(card => {
-                card.addEventListener('mousemove', (e) => {
-                    const rect = card.getBoundingClientRect();
-                    const x = ((e.clientX - rect.left) / rect.width) * 100;
-                    const y = ((e.clientY - rect.top) / rect.height) * 100;
-                    card.style.setProperty('--mouse-x', x + '%');
-                    card.style.setProperty('--mouse-y', y + '%');
-                });
-            });
-
-            themeToggle.addEventListener('click', () => {
-                const isLight = document.documentElement.getAttribute('data-theme') === 'light';
-                document.documentElement.setAttribute('data-theme', isLight ? 'dark' : 'light');
-                localStorage.setItem('theme', isLight ? 'dark' : 'light');
-            });
-
-            const savedTheme = localStorage.getItem('theme');
-            if (savedTheme) {
-                document.documentElement.setAttribute('data-theme', savedTheme);
-            }
-
-            const particlesContainer = document.getElementById('particles');
-            for (let i = 0; i < 30; i++) {
-                const particle = document.createElement('div');
-                particle.className = 'particle';
-                particle.style.left = Math.random() * 100 + '%';
-                particle.style.top = Math.random() * 100 + '%';
-                particle.style.animationDelay = Math.random() * 15 + 's';
-                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
-                particle.style.opacity = Math.random() * 0.4 + 0.1;
-                const size = Math.random() * 4 + 2;
-                particle.style.width = size + 'px';
-                particle.style.height = size + 'px';
-                particlesContainer.appendChild(particle);
-            }
-
-            const title = document.querySelector('.page-title');
-            if (title) {
-                const text = title.textContent;
-                title.innerHTML = '';
-                text.split('').forEach((char, i) => {
-                    const span = document.createElement('span');
-                    span.className = 'char';
-                    span.textContent = char === ' ' ? '\u00A0' : char;
-                    span.style.animationDelay = `${0.3 + i * 0.05}s`;
-                    title.appendChild(span);
-                });
-            }
-        });
-    </script>
+  <script src="index.js"></script>
 </body>
 </html>

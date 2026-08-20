@@ -1,0 +1,18 @@
+{
+  "name": "boudywho.github.io-main",
+  "version": "1.0.0",
+  "description": "Welcome to my digital playground! This is where I experiment with web development, design, and let my creativity run wild 🎨.  It's a work in progress, constantly evolving with new features and improvements.",
+  "main": "index.js",
+  "scripts": {
+    "detect": "impeccable detect .",
+    "doctor": "node .agent/skills/impeccable/scripts/doctor.mjs",
+    "context": "node .agent/skills/impeccable/scripts/context.mjs"
+  },
+  "devDependencies": {
+    "css-select": "^7.0.0",
+    "css-tree": "^3.2.1",
+    "domutils": "^4.0.2",
+    "htmlparser2": "^12.0.0",
+    "impeccable": "^3.6.0"
+  }
+}
